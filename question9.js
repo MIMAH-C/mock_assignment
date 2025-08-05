@@ -1,4 +1,4 @@
-function countVowels(sentence) {
+function Vowels(sentence) {
     const vowels = ['a', 'e', 'i', 'o', 'u'];
     let count = 0;
     for (let char of sentence.toLowerCase()) {
@@ -6,4 +6,4 @@ function countVowels(sentence) {
     }
     return count;
 }
-console.log("Vowels:", countVowels("Hello World"));
+console.log("Vowels:",  Vowels("Hello World"));
